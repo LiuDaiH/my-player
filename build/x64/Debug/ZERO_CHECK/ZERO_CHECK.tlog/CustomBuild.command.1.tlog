@@ -1,0 +1,10 @@
+^C:\USERS\LIUDH\DESKTOP\LEARNINGTOC++\答辩\使用\A212-柳岱宏-2025141460201\MY-PLAYER\BUILD\CMAKEFILES\142F4732692531E084BFEE6912C20BEA\GENERATE.STAMP.RULE
+setlocal
+D:\myVScode\community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SC:/Users/liuDH/Desktop/learningtoC++/答辩/使用/A212-柳岱宏-2025141460201/my-player -BC:/Users/liuDH/Desktop/learningtoC++/答辩/使用/A212-柳岱宏-2025141460201/my-player/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/liuDH/Desktop/learningtoC++/答辩/使用/A212-柳岱宏-2025141460201/my-player/build/my_player.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

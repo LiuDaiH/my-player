@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\build\my_player_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\TimeUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\LyricLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\ThemeManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\ShuffleEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\build\my_player_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\build\my_player_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\build\my_player_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\MainWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\TimeUtils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\LyricLoader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\ThemeManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\src\ShuffleEngine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\liuDH\Desktop\learningtoC++\答辩\使用\A212-柳岱宏-2025141460201\my-player\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{AB3D2377-8E45-371F-96D4-3277CF4B6DDC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BC7C711E-D184-3819-869B-456D832A2146}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
